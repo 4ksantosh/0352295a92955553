@@ -1,0 +1,196 @@
+[Script Info]
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 1920
+PlayResY: 1080
+Timer: 100.0
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,sans-serif,71,&H00FFFFFF,&H00FFFFFF,&H000F0F0F,&H000F0F0F,0,0,0,0,100,100,0,0.00,1,2,3,2,20,20,20,0
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:01.27,0:00:03.77,Default,,0,0,0,,♪♪
+Dialogue: 0,0:00:06.10,0:00:09.31,Default,,0,0,0,,Slipstream, no sign of
+Dialogue: 0,0:00:09.36,0:00:10.86,Default,,0,0,0,,Return to base!
+Dialogue: 0,0:00:10.90,0:00:12.69,Default,,0,0,0,,Affirmative.
+Dialogue: 0,0:00:13.99,0:00:16.83,Default,,0,0,0,,♪♪
+Dialogue: 0,0:00:17.41,0:00:19.04,Default,,0,0,0,,[grunting]
+Dialogue: 0,0:00:20.33,0:00:22.33,Default,,0,0,0,,Ughhh!
+Dialogue: 0,0:00:23.75,0:00:25.29,Default,,0,0,0,,That's the third time today.
+Dialogue: 0,0:00:25.33,0:00:27.92,Default,,0,0,0,,We need to find somewhere safe
+Dialogue: 0,0:00:30.84,0:00:33.68,Default,,0,0,0,,I wanna see that movie!
+Dialogue: 0,0:00:33.72,0:00:35.56,Default,,0,0,0,,[dramatic music]
+Dialogue: 0,0:00:35.59,0:00:38.05,Default,,0,0,0,,♪♪
+Dialogue: 0,0:00:53.61,0:00:55.40,Default,,0,0,0,,{\i1}♪ More than meets the eye ♪{\i0}
+Dialogue: 0,0:00:57.86,0:00:59.70,Default,,0,0,0,,Yeah, you're right, Bee.
+Dialogue: 0,0:00:59.74,0:01:01.58,Default,,0,0,0,,We can't hide like this forever.
+Dialogue: 0,0:01:01.62,0:01:03.04,Default,,0,0,0,,We have to find the Ark
+Dialogue: 0,0:01:03.12,0:01:05.12,Default,,0,0,0,,before the Decepticon armada
+Dialogue: 0,0:01:05.16,0:01:07.58,Default,,0,0,0,,We need to start searching
+Dialogue: 0,0:01:07.62,0:01:09.96,Default,,0,0,0,,We'll split up.
+Dialogue: 0,0:01:12.63,0:01:15.59,Default,,0,0,0,,We can cover more ground
+Dialogue: 0,0:01:15.63,0:01:17.13,Default,,0,0,0,,[jock voice]
+Dialogue: 0,0:01:17.17,0:01:20.13,Default,,0,0,0,,Now I know what you're
+Dialogue: 0,0:01:20.18,0:01:22.73,Default,,0,0,0,,You are so ready!
+Dialogue: 0,0:01:22.76,0:01:24.85,Default,,0,0,0,,I couldn't agree more.
+Dialogue: 0,0:01:24.89,0:01:27.14,Default,,0,0,0,,Sure you don't remember
+Dialogue: 0,0:01:27.18,0:01:29.60,Default,,0,0,0,,and your fighting skills
+Dialogue: 0,0:01:29.65,0:01:32.03,Default,,0,0,0,,But when I first found you,
+Dialogue: 0,0:01:32.07,0:01:34.15,Default,,0,0,0,,you were a total mess.
+Dialogue: 0,0:01:34.19,0:01:37.11,Default,,0,0,0,,You were going around in
+Dialogue: 0,0:01:37.86,0:01:40.32,Default,,0,0,0,,But we've come so far.
+Dialogue: 0,0:01:40.36,0:01:42.15,Default,,0,0,0,,Not far enough, but...
+Dialogue: 0,0:01:42.20,0:01:44.37,Default,,0,0,0,,You can handle
+Dialogue: 0,0:01:46.20,0:01:49.45,Default,,0,0,0,,Even if you're one-fourth
+Dialogue: 0,0:01:49.50,0:01:51.09,Default,,0,0,0,,that's enough.
+Dialogue: 0,0:01:51.13,0:01:53.80,Default,,0,0,0,,If you have doubts,
+Dialogue: 0,0:01:53.84,0:01:56.34,Default,,0,0,0,,[gameshow voice] Stop the
+Dialogue: 0,0:01:56.38,0:01:58.97,Default,,0,0,0,,-Look at this!
+Dialogue: 0,0:01:59.01,0:02:02.18,Default,,0,0,0,,Huh? An Autobot distress signal?
+Dialogue: 0,0:02:02.22,0:02:04.06,Default,,0,0,0,,Oh, forget all that.
+Dialogue: 0,0:02:04.10,0:02:05.10,Default,,0,0,0,,Let's go!
+Dialogue: 0,0:02:08.06,0:02:10.44,Default,,0,0,0,,♪♪
+Dialogue: 0,0:02:16.32,0:02:18.91,Default,,0,0,0,,This is where the distress
+Dialogue: 0,0:02:19.32,0:02:22.28,Default,,0,0,0,,[jock voice]
+Dialogue: 0,0:02:23.24,0:02:25.03,Default,,0,0,0,,I don't like this either.
+Dialogue: 0,0:02:25.08,0:02:27.21,Default,,0,0,0,,Looks like trouble!
+Dialogue: 0,0:02:27.24,0:02:29.53,Default,,0,0,0,,Last one in is a rotten egg!
+Dialogue: 0,0:02:33.25,0:02:35.71,Default,,0,0,0,,What's a rotten egg?
+Dialogue: 0,0:02:42.72,0:02:43.30,Default,,0,0,0,,Ugh!
+Dialogue: 0,0:02:54.86,0:02:55.90,Default,,0,0,0,,It doesn't look like
+Dialogue: 0,0:02:55.94,0:02:58.28,Default,,0,0,0,,there's been anybody
+Dialogue: 0,0:02:58.32,0:03:00.95,Default,,0,0,0,,The signal is getting stronger
+Dialogue: 0,0:03:06.70,0:03:09.49,Default,,0,0,0,,♪♪
+Dialogue: 0,0:03:14.58,0:03:17.38,Default,,0,0,0,,[music continues]
+Dialogue: 0,0:03:21.76,0:03:25.26,Default,,0,0,0,,The Autobot signal's coming from
+Dialogue: 0,0:03:25.30,0:03:28.26,Default,,0,0,0,,[gameshow voice] And what's
+Dialogue: 0,0:03:28.31,0:03:30.27,Default,,0,0,0,,Let's find out!
+Dialogue: 0,0:03:30.31,0:03:32.23,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:03:34.77,0:03:37.23,Default,,0,0,0,,[grunting] Argh!
+Dialogue: 0,0:03:42.32,0:03:45.16,Default,,0,0,0,,[eerie music]
+Dialogue: 0,0:03:45.70,0:03:47.91,Default,,0,0,0,,[throbbing]
+Dialogue: 0,0:03:48.37,0:03:52.29,Default,,0,0,0,,Not crew! Not crew!
+Dialogue: 0,0:03:52.33,0:03:54.29,Default,,0,0,0,,Crew! Authorized.
+Dialogue: 0,0:03:54.33,0:03:58.25,Default,,0,0,0,,Hello crew member Bumblebee.
+Dialogue: 0,0:03:59.80,0:04:01.30,Default,,0,0,0,,How can I be of assistance?
+Dialogue: 0,0:04:01.34,0:04:04.09,Default,,0,0,0,,A drone?
+Dialogue: 0,0:04:04.13,0:04:06.93,Default,,0,0,0,,Did you send the
+Dialogue: 0,0:04:06.97,0:04:09.06,Default,,0,0,0,,-Not crew! Not crew!
+Dialogue: 0,0:04:10.85,0:04:12.69,Default,,0,0,0,,How can I be of assistance?
+Dialogue: 0,0:04:12.73,0:04:15.61,Default,,0,0,0,,You look familiar.
+Dialogue: 0,0:04:15.64,0:04:17.31,Default,,0,0,0,,Yes indeed!
+Dialogue: 0,0:04:17.35,0:04:20.15,Default,,0,0,0,,I am the mobile back-up memory
+Dialogue: 0,0:04:20.19,0:04:22.32,Default,,0,0,0,,My directives are
+Dialogue: 0,0:04:22.36,0:04:25.16,Default,,0,0,0,,and assist all crew members
+Dialogue: 0,0:04:25.20,0:04:27.95,Default,,0,0,0,,This is a copy
+Dialogue: 0,0:04:27.99,0:04:29.49,Default,,0,0,0,,Tell us where the Ark is.
+Dialogue: 0,0:04:29.53,0:04:33.03,Default,,0,0,0,,As I said unauthorized person:
+Dialogue: 0,0:04:33.08,0:04:34.96,Default,,0,0,0,,Listen you...
+Dialogue: 0,0:04:35.00,0:04:37.13,Default,,0,0,0,,You can talk to me, right?
+Dialogue: 0,0:04:37.17,0:04:41.34,Default,,0,0,0,,Absolutely! I enjoy talking
+Dialogue: 0,0:04:41.38,0:04:45.72,Default,,0,0,0,,[pirate voice] Argh! So tell
+Dialogue: 0,0:04:45.76,0:04:48.35,Default,,0,0,0,,I'm sorry, but I cannot answer
+Dialogue: 0,0:04:48.39,0:04:50.94,Default,,0,0,0,,about the location
+Dialogue: 0,0:04:50.97,0:04:52.22,Default,,0,0,0,,Why not?
+Dialogue: 0,0:04:52.27,0:04:54.81,Default,,0,0,0,,Because I am a trap!
+Dialogue: 0,0:04:54.85,0:04:57.56,Default,,0,0,0,,[loud bangs]
+Dialogue: 0,0:05:00.02,0:05:02.23,Default,,0,0,0,,[mocking laughter]
+Dialogue: 0,0:05:03.40,0:05:05.86,Default,,0,0,0,,Oooh! This is the trap part!
+Dialogue: 0,0:05:07.49,0:05:09.37,Default,,0,0,0,,[chuckles]
+Dialogue: 0,0:05:12.41,0:05:14.00,Default,,0,0,0,,[evil laugh]
+Dialogue: 0,0:05:14.04,0:05:15.88,Default,,0,0,0,,Who invited you to the party?
+Dialogue: 0,0:05:15.91,0:05:17.79,Default,,0,0,0,,This is not going to be
+Dialogue: 0,0:05:17.83,0:05:20.37,Default,,0,0,0,,Do you need advice
+Dialogue: 0,0:05:20.42,0:05:23.38,Default,,0,0,0,,No, just tell us
+Dialogue: 0,0:05:23.42,0:05:26.59,Default,,0,0,0,,So sorry! You are still
+Dialogue: 0,0:05:26.63,0:05:29.38,Default,,0,0,0,,[footsteps]
+Dialogue: 0,0:05:29.43,0:05:31.39,Default,,0,0,0,,Not this time, Autobot!
+Dialogue: 0,0:05:31.43,0:05:33.35,Default,,0,0,0,,Back off, punk!
+Dialogue: 0,0:05:35.43,0:05:38.85,Default,,0,0,0,,Couldn't resist answering
+Dialogue: 0,0:05:41.61,0:05:44.32,Default,,0,0,0,,Didn't think you would fall
+Dialogue: 0,0:05:44.36,0:05:47.41,Default,,0,0,0,,Finally this annoying little Ark
+Dialogue: 0,0:05:47.44,0:05:50.40,Default,,0,0,0,,other than saying "not crew!"
+Dialogue: 0,0:05:50.45,0:05:53.79,Default,,0,0,0,,Well, you're not!
+Dialogue: 0,0:05:53.83,0:05:56.37,Default,,0,0,0,,I need Bumblebee
+Dialogue: 0,0:05:57.66,0:05:59.50,Default,,0,0,0,,But I have a feeling
+Dialogue: 0,0:05:59.54,0:06:01.83,Default,,0,0,0,,without an incentive.
+Dialogue: 0,0:06:05.46,0:06:08.59,Default,,0,0,0,,[groaning] Argh!
+Dialogue: 0,0:06:08.63,0:06:10.42,Default,,0,0,0,,So that's your incentive.
+Dialogue: 0,0:06:10.47,0:06:14.06,Default,,0,0,0,,Order this drone to tell us
+Dialogue: 0,0:06:14.10,0:06:15.85,Default,,0,0,0,,Huh...  don't do it, Bee.
+Dialogue: 0,0:06:15.89,0:06:18.48,Default,,0,0,0,,In your dreams, dirtbag!
+Dialogue: 0,0:06:21.69,0:06:23.98,Default,,0,0,0,,[grunting] Arghh!
+Dialogue: 0,0:06:26.36,0:06:27.99,Default,,0,0,0,,Aggghhh!
+Dialogue: 0,0:06:29.74,0:06:31.45,Default,,0,0,0,,Crew member needs assistance!
+Dialogue: 0,0:06:31.49,0:06:33.66,Default,,0,0,0,,Activating defensive shield.
+Dialogue: 0,0:06:35.12,0:06:37.33,Default,,0,0,0,,[grunts] Arghh!
+Dialogue: 0,0:06:38.00,0:06:41.30,Default,,0,0,0,,Woo! Woah! Eeh-ahh!
+Dialogue: 0,0:06:43.13,0:06:45.38,Default,,0,0,0,,Look! I'm a diversion.
+Dialogue: 0,0:06:45.42,0:06:47.67,Default,,0,0,0,,This is a great time
+Dialogue: 0,0:06:47.71,0:06:49.92,Default,,0,0,0,,Come on, Bee!
+Dialogue: 0,0:06:51.01,0:06:53.72,Default,,0,0,0,,[grunts] Ahh! Ugh!
+Dialogue: 0,0:06:53.76,0:06:56.55,Default,,0,0,0,,I'm helping! Wait for me!
+Dialogue: 0,0:06:56.60,0:06:57.60,Default,,0,0,0,,[groans]
+Dialogue: 0,0:07:00.52,0:07:03.73,Default,,0,0,0,,It's been millions of years
+Dialogue: 0,0:07:03.77,0:07:05.69,Default,,0,0,0,,I've got so much to tell you!
+Dialogue: 0,0:07:05.73,0:07:08.48,Default,,0,0,0,,Right now,
+Dialogue: 0,0:07:08.53,0:07:10.91,Default,,0,0,0,,But you're going to tell
+Dialogue: 0,0:07:10.95,0:07:12.49,Default,,0,0,0,,once we're somewhere safe.
+Dialogue: 0,0:07:12.53,0:07:14.49,Default,,0,0,0,,I'll tell him.
+Dialogue: 0,0:07:14.53,0:07:15.37,Default,,0,0,0,,[both] Not crew!
+Dialogue: 0,0:07:15.41,0:07:17.79,Default,,0,0,0,,I get it.
+Dialogue: 0,0:07:18.04,0:07:19.50,Default,,0,0,0,,No matter what, Bee,
+Dialogue: 0,0:07:19.54,0:07:22.92,Default,,0,0,0,,we have to keep this irritating
+Dialogue: 0,0:07:22.96,0:07:25.50,Default,,0,0,0,,It's the key
+Dialogue: 0,0:07:25.54,0:07:27.46,Default,,0,0,0,,You got it, coach!
+Dialogue: 0,0:07:29.21,0:07:30.38,Default,,0,0,0,,Which way now?
+Dialogue: 0,0:07:30.42,0:07:32.50,Default,,0,0,0,,Bumblebee, I can project
+Dialogue: 0,0:07:32.55,0:07:36.51,Default,,0,0,0,,-of this installation.
+Dialogue: 0,0:07:40.56,0:07:43.61,Default,,0,0,0,,Split up!
+Dialogue: 0,0:07:46.77,0:07:47.73,Default,,0,0,0,,[beeping]
+Dialogue: 0,0:07:47.77,0:07:51.19,Default,,0,0,0,,Bee? Are you okay?
+Dialogue: 0,0:07:51.24,0:07:53.53,Default,,0,0,0,,You are in another tunnel?
+Dialogue: 0,0:07:53.57,0:07:55.53,Default,,0,0,0,,I will come assist you!
+Dialogue: 0,0:07:55.57,0:07:58.74,Default,,0,0,0,,Are you talking to Bee?
+Dialogue: 0,0:07:58.78,0:08:00.62,Default,,0,0,0,,There she is!
+Dialogue: 0,0:08:02.00,0:08:04.96,Default,,0,0,0,,[action music]
+Dialogue: 0,0:08:05.79,0:08:07.79,Default,,0,0,0,,Uh!
+Dialogue: 0,0:08:09.25,0:08:10.54,Default,,0,0,0,,[lazers powering up]
+Dialogue: 0,0:08:12.17,0:08:15.01,Default,,0,0,0,,[running footsteps]
+Dialogue: 0,0:08:17.05,0:08:19.97,Default,,0,0,0,,We're going to crush you,
+Dialogue: 0,0:08:20.01,0:08:21.93,Default,,0,0,0,,[announcer voice]
+Dialogue: 0,0:08:21.97,0:08:23.97,Default,,0,0,0,,And they're off!
+Dialogue: 0,0:08:24.81,0:08:27.06,Default,,0,0,0,,-[engine roaring]
+Dialogue: 0,0:08:28.69,0:08:31.28,Default,,0,0,0,,We have a winner!
+Dialogue: 0,0:08:36.45,0:08:39.58,Default,,0,0,0,,Bee! Can't go that way.
+Dialogue: 0,0:08:39.62,0:08:41.21,Default,,0,0,0,,Hah! Ditto!
+Dialogue: 0,0:08:41.24,0:08:43.66,Default,,0,0,0,,We've got to find another way
+Dialogue: 0,0:08:43.70,0:08:45.24,Default,,0,0,0,,Uh... what she said!
+Dialogue: 0,0:08:45.29,0:08:48.58,Default,,0,0,0,,You got it! This abandoned
+Dialogue: 0,0:08:48.63,0:08:51.51,Default,,0,0,0,,but I have a complete map
+Dialogue: 0,0:08:53.63,0:08:56.51,Default,,0,0,0,,Good news! There's a door
+Dialogue: 0,0:08:56.55,0:08:58.55,Default,,0,0,0,,Isn't that great?
+Dialogue: 0,0:08:59.93,0:09:01.89,Default,,0,0,0,,[crashing noise]
+Dialogue: 0,0:09:05.10,0:09:07.35,Default,,0,0,0,,This is where we came in!
+Dialogue: 0,0:09:12.23,0:09:13.23,Default,,0,0,0,,[groans]
+Dialogue: 0,0:09:15.11,0:09:17.57,Default,,0,0,0,,We are definitely escaping now!
+Dialogue: 0,0:09:20.45,0:09:22.74,Default,,0,0,0,,You're not going anywhere!
+Dialogue: 0,0:09:24.87,0:09:25.87,Default,,0,0,0,,Huh?
+Dialogue: 0,0:09:26.91,0:09:29.29,Default,,0,0,0,,Arghhhhhh!
+Dialogue: 0,0:09:29.83,0:09:32.33,Default,,0,0,0,,Ugh! [groans]
+Dialogue: 0,0:09:32.38,0:09:34.34,Default,,0,0,0,,Hu-ah!
+Dialogue: 0,0:09:36.88,0:09:38.59,Default,,0,0,0,,[alarm sounds]
+Dialogue: 0,0:09:40.51,0:09:44.64,Default,,0,0,0,,Teletraan-X holds the future of
+Dialogue: 0,0:09:44.68,0:09:45.68,Default,,0,0,0,,Go!
+Dialogue: 0,0:09:47.68,0:09:49.43,Default,,0,0,0,,[grunts]
+Dialogue: 0,0:09:49.48,0:09:52.86,Default,,0,0,0,,Huh! Ahhh.
+Dialogue: 0,0:09:52.90,0:09:56.61,Default,,0,0,0,,Get Teletraan-X as far
+Dialogue: 0,0:09:58.28,0:09:59.28,Default,,0,0,0,,Now!
+Dialogue: 0,0:10:05.37,0:10:09.42,Default,,0,0,0,,♪♪
+Dialogue: 0,0:10:11.58,0:10:13.46,Default,,0,0,0,,Windblade.
+Dialogue: 0,0:10:13.50,0:10:15.17,Default,,0,0,0,,The Decepticons
+Dialogue: 0,0:10:15.21,0:10:17.46,Default,,0,0,0,,and come after us
+Dialogue: 0,0:10:17.51,0:10:20.31,Default,,0,0,0,,Would you like a list
+Dialogue: 0,0:10:26.72,0:10:29.52,Default,,0,0,0,,Oooh! This is a good
